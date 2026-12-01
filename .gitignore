@@ -1,0 +1,10 @@
+.atl/
+/odd/tasks/portable-publication.md
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.swp
+*.swo
+odd/
